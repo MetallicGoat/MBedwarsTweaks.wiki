@@ -1,4 +1,3 @@
-# MBedwarsTweaks
 Tweaks & Features for MBedWars
 
 [**Discord Support**](https://discord.gg/RC2mtdcEdD)
